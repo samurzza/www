@@ -1,0 +1,10 @@
+{
+  "folders": [
+	{
+		"path": "../../../../../index.t3lm"
+	}
+],
+  "settings": {
+    "liveServer.settings.multiRootWorkspaceName": "html"
+  }
+}
